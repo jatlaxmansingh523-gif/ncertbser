@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCERT-BSER</title>
+    <style>
+        /* === MODERN CLEAN DESIGN SYSTEM === */
+        :root {
+            --primary: #6c5ce7;
+            --dark: #1e272e;
+            --light: #f5f6fa;
+            --border: #edf2f7;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; padding-bottom: 50px; }
+
+        header { background: linear-gradient(135deg, var(--dark), #0f141c); color: white; padding: 25px 20px; text-align: center; border-bottom: 4px solid var(--primary); }
+        header h1 { font-size: 28px; font-weight: 800; }
+        header p { font-size: 14px; margin-top: 5px; opacity: 0.8; }
+
+        .container { max-width: 1000px; width: 100%; margin: 20px auto; padding: 0 15px; }
+
+        /* CSS BASED ACCORDION (NO JAVASCRIPT NEEDED TO CLICK) */
+        .dropdown-section { background: white; margin-bottom: 15px; border-radius: 8px; border: 1px solid var(--border); overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+        
+        /* Hidden Checkbox Trick */
+        .toggle-input { display: none; }
+        
+        /* Clickable Labels acting as Buttons */
+        .click-label { background: #ffffff; color: var(--dark); padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; font-size: 17px; font-weight: 700; cursor: pointer; user-select: none; border-bottom: 1px solid transparent; transition: 0.2s; }
+        .click-label:hover { background: #f9f8ff; color: var(--primary); }
+        .click-label::after { content: '▼'; font-size: 12px; color: #a4b0be; transition: 0.2s; }
+
+        .medium-label { background: var(--dark); color: white; font-size: 19px; }
+        .medium-label:hover { background: #111; color: white; }
+        .class-label { background: #f8f9fa; padding-left: 35px; border-left: 4px solid var(--primary); }
+        .subject-label { background: #ffffff; padding-left: 55px; color: #e67e22; font-size: 15px; }
+
+        /* Content Panel Hiding/Showing Logic via pure CSS */
+        .content-panel { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; background: #fafbfc; }
+        
+        /* When checkbox is checked, show the content instantly */
+        .toggle-input:checked ~ .content-panel { max-height: 2000px; }
+        .toggle-input:checked ~ .click-label::after { content: '▲'; color: var(--primary); }
+
+        /* Material Lists & Buttons */
+        .material-box { padding: 15px 20px; padding-left: 75px; background: white; border-top: 1px dashed var(--border); }
+        .ch-title { font-size: 15px; font-weight: bold; color: var(--dark); margin-bottom: 10px; }
+        
+        .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+        .download-btn { background: #3498db; color: white; text-decoration: none; padding: 6px 14px; border-radius: 4px; font-size: 13px; font-weight: bold; transition: 0.2s; border: none; cursor: pointer; }
+        .download-btn.notes { background: #2ecc71; }
+        .download-btn.pyq { background: #e67e22; }
+        .download-btn:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📚 NCERTBSER</h1>
+        <p>यहाँ सभी पुस्तकें उपलब्ध हैं 💯</p>
+    </header>
+
+    <div class="container">
+
+        <!-- ========================================== -->
+        <!-- MEDIUM 1: हिंदी माध्यम -->
+        <!-- ========================================== -->
+        <div class="dropdown-section">
+            <input type="checkbox" id="med-hi" class="toggle-input">
+            <label for="med-hi" class="click-label medium-label">हिंदी माध्यम (Hindi Medium)</label>
+            
+            <div class="content-panel">
+                
+                <!-- CLASS 8 Inside Hindi Medium -->
+                <div class="dropdown-section" style="margin: 10px; box-shadow: none;">
+                    <input type="checkbox" id="class-8-hi" class="toggle-input">
+                    <label for="class-8-hi" class="click-label class-label">कक्षा 8वीं (Class 8)</label>
+                    
+                    <div class="content-panel">
+                        
+                        <!-- SUBJECT: SCIENCE Inside Class 8 -->
+                        <div class="dropdown-section" style="margin: 5px; box-shadow: none;">
+                            <input type="checkbox" id="sub-sci-hi" class="toggle-input">
+                            <label for="sub-sci-hi" class="click-label subject-label">🔬 विज्ञान (Science)</label>
+                            
+                            <div class="content-panel">
+                                <!-- CHAPTER 1 DATA -->
+                                <div class="material-box">
+                                    <div class="ch-title">अध्याय 1: फसल उत्पादन एवं प्रबंध</div>
+                                    <div class="btn-group">
+                                        <a href="https://drive.google.com/file/d/134rAtyi99BFs0c4Zc1yki6JGlWvGM07D/preview" target="_blank" class="download-btn">📄 पूरा चैप्टर (Book)</a>
+                                        <a href="https://drive.google.com/file/d/18mp-a3K9Anja7pZkwEv_S8FGWNuGUiIU/preview" target="_blank" class="download-btn notes">📝 शार्ट नोट्स (Notes)</a>
+                                        <a href="crop_pyq.pdf" target="_blank" class="download-btn pyq">🎯 महत्वपूर्ण प्रश्न (PYQs)</a>
+                                    </div>
+                                </div>
+                                <!-- CHAPTER 2 DATA -->
+                                <div class="material-box">
+                                    <div class="ch-title">अध्याय 2: सूक्ष्मजीव: मित्र एवं शत्रु</div>
+                                    <div class="btn-group">
+                                        <a href="ch2_book.pdf" target="_blank" class="download-btn">📄 पूरा चैप्टर</a>
+                                        <a href="ch2_notes.pdf" target="_blank" class="download-btn notes">📝 शार्ट नोट्स</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SUBJECT: MATHS Inside Class 8 -->
+                        <div class="dropdown-section" style="margin: 5px; box-shadow: none;">
+                            <input type="checkbox" id="sub-math-hi" class="toggle-input">
+                            <label for="sub-math-hi" class="click-label subject-label">📐 गणित (Maths)</label>
+                            
+                            <div class="content-panel">
+                                <div class="material-box">
+                                    <div class="ch-title">अध्याय 1: परिमेय संख्याएँ</div>
+                                    <div class="btn-group">
+                                        <a href="math_ch1.pdf" target="_blank" class="download-btn">📄 पूरा चैप्टर</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- CLASS 9 Inside Hindi Medium (आप इसी तरह बढ़ा सकते हैं) -->
+                <div class="dropdown-section" style="margin: 10px; box-shadow: none;">
+                    <input type="checkbox" id="class-9-hi" class="toggle-input">
+                    <label for="class-9-hi" class="click-label class-label">कक्षा 9वीं (Class 9)</label>
+                    <div class="content-panel">
+                        <div class="material-box" style="color: #7f8c8d; font-size: 13px;">कक्षा 9 का डेटा यहाँ ऊपर की तरह जोड़ सकते हैं।</div>
+                    </div>
+                </div>
+
+                <!-- CLASS 10 Inside Hindi Medium (आप इसी तरह बढ़ा सकते हैं) -->
+                <div class="dropdown-section" style="margin: 10px; box-shadow: none;">
+                    <input type="checkbox" id="class-10-hi" class="toggle-input">
+                    <label for="class-10-hi" class="click-label class-label">कक्षा 10वीं (Class 10)</label>
+    
+                    <div class="content-panel">
+        
+                        <!-- विषय 1: विज्ञान -->
+                        <div class="dropdown-section" style="margin: 5px; box-shadow: none;">
+                            <input type="checkbox" id="sub-sci-c10" class="toggle-input">
+                            <label for="sub-sci-c10" class="click-label subject-label">🔬 विज्ञान (Science)</label>
+            
+                            <div class="content-panel">
+                                <div class="material-box">
+                                    <div class="ch-title">अध्याय 1: रासायनिक अभिक्रियाएं एवं समीकरण</div>
+                                    <div class="btn-group">
+                                        <a href="c10_sci_ch1.pdf" target="_blank" class="download-btn">📄 पूरा चैप्टर (Book)</a>
+                                        <a href="c10_sci_notes1.pdf" target="_blank" class="download-btn notes">📝 शार्ट नोट्स (Notes)</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+                 <!-- === कक्षा 10वीं का कोड यहाँ समाप्त === -->
+
+
+        <!-- ========================================== -->
+        <!-- MEDIUM 2: ENGLISH MEDIUM -->
+        <!-- ========================================== -->
+        <div class="dropdown-section">
+            <input type="checkbox" id="med-en" class="toggle-input">
+            <label for="med-en" class="click-label medium-label">English Medium</label>
+            
+            <div class="content-panel">
+                <div class="material-box" style="color: #7f8c8d; font-size: 14px; text-align: center;">English Medium classes setup is ready. You can paste chapter buttons inside here.</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
